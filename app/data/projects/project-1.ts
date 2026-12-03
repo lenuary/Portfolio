@@ -2,7 +2,7 @@ import type { ProjectItem } from "~/composables/useProjects";
 
 export const project: ProjectItem = {
   slug: "kocie-wzgorze",
-  order: 1,
+  order: 2,
   title: "Kocie Wzgórze",
   summary:
     "A modern, visually driven website for a cat shelter, designed to connect rescued cats with people looking for a new companion.",
