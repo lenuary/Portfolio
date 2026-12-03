@@ -2,7 +2,7 @@ import type { ProjectItem } from '~/composables/useProjects'
 
 export const project: ProjectItem = {
   slug: 'project-2',
-  order: 2,
+  order: 3,
   title: 'Project 02',
   summary:
     'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
